@@ -1,0 +1,42 @@
+[
+    [
+        "Hamburguesa",
+        "Comidas",
+        25000
+    ],
+    [
+        "Pizza",
+        "Comidas",
+        30000
+    ],
+    [
+        "Limonada",
+        "Bebidas",
+        8000
+    ],
+    [
+        "Jugo natural",
+        "Bebidas",
+        12000
+    ],
+    [
+        "Ensalada",
+        "Entradas",
+        18000
+    ],
+    [
+        "Papas fritas",
+        "Acompañamientos",
+        15000
+    ],
+    [
+        "jugo de mora",
+        "bebida",
+        4500.0
+    ],
+    [
+        "perro caliente",
+        "comidas",
+        25000.0
+    ]
+]
